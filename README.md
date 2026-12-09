@@ -73,50 +73,65 @@ Design and development of an interactive digital learning tool that supports ear
 
 ### 🚀 Featured projects
 
-<div align="center">
-  <a href="https://github.com/Noon131/Smart-Medicine-Dispenser"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Smart-Medicine-Dispenser&theme=tokyonight&hide_border=true" alt="Smart-Medicine-Dispenser" /></a>
-  <a href="https://github.com/Noon131/NoteVerse"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=NoteVerse&theme=tokyonight&hide_border=true" alt="NoteVerse" /></a>
-  <a href="https://github.com/Noon131/diu-shopbot-compiler"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=diu-shopbot-compiler&theme=tokyonight&hide_border=true" alt="diu-shopbot-compiler" /></a>
-  <a href="https://github.com/Noon131/diu-super-shop-management"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=diu-super-shop-management&theme=tokyonight&hide_border=true" alt="diu-super-shop-management" /></a>
-  <a href="https://github.com/Noon131/Distributed-Task-Scheduler"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Distributed-Task-Scheduler&theme=tokyonight&hide_border=true" alt="Distributed-Task-Scheduler" /></a>
-  <a href="https://github.com/Noon131/A-Rainy-Day-at-DIU"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=A-Rainy-Day-at-DIU&theme=tokyonight&hide_border=true" alt="A-Rainy-Day-at-DIU" /></a>
-  <a href="https://github.com/Noon131/Hotel-Management-Network"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Hotel-Management-Network&theme=tokyonight&hide_border=true" alt="Hotel-Management-Network" /></a>
-  <a href="https://github.com/Noon131/Noon131.github.io"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Noon131.github.io&theme=tokyonight&hide_border=true" alt="Noon131.github.io" /></a>
-</div>
-
-<details>
-<summary><b>📋 See all projects as a list</b></summary>
-<br/>
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🤖 [**AMMAU · Smart Medicine Dispenser**](https://github.com/Noon131/Smart-Medicine-Dispenser) | Raspberry Pi dispenser with Bangla/English voice alerts and insulin dose support (final-year, QRARG) | Raspberry Pi · Flask · JS |
-| 📝 [**NoteVerse**](https://github.com/Noon131/NoteVerse) | Themed notes PWA with mood tracking, sticky board and offline support | HTML · CSS · JS |
-| ⚙️ [**Distributed Task Scheduler**](https://github.com/Noon131/Distributed-Task-Scheduler) | Resource-aware preemptive priority scheduler simulation | Python |
-| 🌧️ [**A Rainy Day at DIU**](https://github.com/Noon131/A-Rainy-Day-at-DIU) | Animated campus scene built only from OpenGL primitives | C++ · OpenGL |
-| 🏨 [**Hotel Management Network**](https://github.com/Noon131/Hotel-Management-Network) | Multi-floor hotel network with VLANs and subnetting | Cisco Packet Tracer |
-| 🤖 [**ShopBot Script Compiler**](https://github.com/Noon131/diu-shopbot-compiler) | Chatbot scripting language compiler for DIU Super Shop | C · Flex · Bison |
-| 🛒 [**DIU Super Shop Management**](https://github.com/Noon131/diu-super-shop-management) | Inventory, billing and sales reporting system | MySQL · HTML · CSS · JS |
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>🤖 <a href="https://github.com/Noon131/Smart-Medicine-Dispenser">AMMAU · Smart Medicine Dispenser</a></h4>
+<sub>Raspberry Pi dispenser with Bangla/English voice alerts and insulin dose support</sub><br/><br/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h4>📝 <a href="https://github.com/Noon131/NoteVerse">NoteVerse</a></h4>
+<sub>Themed notes PWA with mood tracking, sticky board and offline support</sub><br/><br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" /> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>💬 <a href="https://github.com/Noon131/diu-shopbot-compiler">ShopBot Script Compiler</a></h4>
+<sub>Chatbot scripting language compiler for DIU Super Shop</sub><br/><br/>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square" /> <img src="https://img.shields.io/badge/Flex_%26_Bison-555?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h4>🛒 <a href="https://github.com/Noon131/diu-super-shop-management">DIU Super Shop Management</a></h4>
+<sub>Inventory, billing and sales reporting system</sub><br/><br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" /> <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>⚙️ <a href="https://github.com/Noon131/Distributed-Task-Scheduler">Distributed Task Scheduler</a></h4>
+<sub>Resource-aware preemptive priority scheduler simulation</sub><br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" /> <img src="https://img.shields.io/badge/OS-333?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h4>🌧️ <a href="https://github.com/Noon131/A-Rainy-Day-at-DIU">A Rainy Day at DIU</a></h4>
+<sub>Animated campus scene built only from OpenGL primitives</sub><br/><br/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square" /> <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🏨 <a href="https://github.com/Noon131/Hotel-Management-Network">Hotel Management Network</a></h4>
+<sub>Multi-floor hotel network with VLANs and subnetting</sub><br/><br/>
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square" /> <img src="https://img.shields.io/badge/Networking-0A66C2?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h4>🌐 <a href="https://github.com/Noon131/Noon131.github.io">Portfolio Website</a></h4>
+<sub>My personal portfolio with themes, CV view and download</sub><br/><br/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" />
+</td>
+</tr>
+</table>
 
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Noon131&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noon131&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noon131&theme=tokyonight" alt="Contribution details" width="100%" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noon131&theme=tokyonight" alt="Stats" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noon131&theme=tokyonight" alt="Repos per language" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Noon131&theme=tokyonight" alt="Most commit language" height="160" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Noon131&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-### 🏅 GitHub trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Noon131&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10" alt="Trophies" />
-</div>
-
-### 🐍 Contribution activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Noon131&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 </div>
