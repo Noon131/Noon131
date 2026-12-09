@@ -1,12 +1,15 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Mubas+Sera+Noon+%F0%9F%91%8B;CSE+(AI)+%40+Daffodil+International+University;Research+Assistant+%40+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="Typing intro" />
+<h1>Hi, I'm Mubas Sera Noon 👋</h1>
+
+<h3>CSE student at Daffodil International University, majoring in AI<br/>Research Assistant at DazDream Technologies · Smart health &amp; AI systems</h3>
 
 <p>
-  <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-noon131.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mubas-sera-noon-35a5b4343/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:noontasnim131@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://noon131.github.io/assets/cv.pdf"><img src="https://img.shields.io/badge/Download_CV-22D3EE?style=for-the-badge&logo=readdotcv&logoColor=black" alt="CV"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Noon131&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
 </div>
@@ -79,8 +82,4 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Noon131&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Noon131&color=6c63ff&style=flat-square&label=Profile+views" alt="Profile views" />
 </div>
