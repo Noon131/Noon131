@@ -117,9 +117,9 @@ Design and development of an interactive digital learning tool that supports ear
 <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square" /> <img src="https://img.shields.io/badge/Networking-0A66C2?style=flat-square" />
 </td>
 <td width="50%" valign="top">
-<h4>🌐 <a href="https://github.com/Noon131/Noon131.github.io">Portfolio Website</a></h4>
-<sub>My personal portfolio with themes, CV view and download</sub><br/><br/>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" />
+<h4>💵 <a href="https://github.com/Noon131/visionpay-terminal">VisionPay Terminal</a></h4>
+<sub>Bangla-voice AI cash counter and fake note checker · AI Dev Fest 2026</sub><br/><br/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" /> <img src="https://img.shields.io/badge/EasyOCR-FF6F00?style=flat-square" />
 </td>
 </tr>
 </table>
