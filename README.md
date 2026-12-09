@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://noon131.github.io"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2500&pause=1500&color=E6EDF3&background=00000000&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Mubas+Sera+Noon+%F0%9F%91%8B" alt="Hi, I'm Mubas Sera Noon" /></a>
+<a href="https://noon131.github.io"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2500&pause=1500&color=6C63FF&background=00000000&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Mubas+Sera+Noon+%F0%9F%91%8B" alt="Hi, I'm Mubas Sera Noon" /></a>
 
-<a href="https://noon131.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&height=40&lines=CSE+student+at+Daffodil+International+University;Majoring+in+Artificial+Intelligence;Research+Assistant+at+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="About me in one line" /></a>
+<a href="https://noon131.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&height=40&lines=CSE+student+at+Daffodil+International+University;Majoring+in+Artificial+Intelligence;Research+Assistant+at+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="About me in one line" /></a>
 
 <p>
   <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
