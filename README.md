@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Mubas Sera Noon 👋</h1>
 
-<h3>CSE student at Daffodil International University, majoring in AI<br/>Research Assistant at DazDream Technologies · Smart health &amp; AI systems</h3>
+<h3>CSE student at Daffodil International University, majoring in AI<br/>Research Assistant at DazDream Technologies</h3>
 
 <p>
   <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
