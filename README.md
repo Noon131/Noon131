@@ -18,13 +18,13 @@
 
 ### 💫 About me
 
-- 🎓 4th-year **Computer Science & Engineering** student at **Daffodil International University**, majoring in **Artificial Intelligence**
-- 🔬 **Research Assistant** at DazDream Technologies · member of the **Quantum Robotics and Automation Research Group (QRARG)**
-- 🌱 Working on **insulin dose prediction** for diabetic patients and an **interactive learning tool** for early childhood education
-- 🛠️ I build where people meet technology: smart health devices, AI tools, networks and systems
-- 👯 Open to collaborate on **AI, IoT and research projects**
-- 💬 Ask me about **C/C++, Java, OOP, DBMS, Operating Systems and Computer Networks**
-- 📫 Reach me at **noontasnim131@gmail.com**
+I'm a final-year **Computer Science & Engineering** student at **Daffodil International University**, majoring in **Artificial Intelligence**. I work as a **Research Assistant at DazDream Technologies** and I'm a member of the **Quantum Robotics and Automation Research Group (QRARG)**.
+
+I like building practical technology for everyday problems, from smart health devices to AI tools that speak Bangla.
+
+- 🔬 **Researching:** insulin dose prediction for diabetic patients, and an interactive learning tool for young children
+- 🛠️ **Building with:** Python, C/C++, Java, SQL, IoT and Raspberry Pi
+- 🤝 **Open to:** collaboration on AI, IoT and research projects
 
 ### 🏆 Achievements
 
