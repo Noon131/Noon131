@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mubas+Sera+Noon+%F0%9F%91%8B;CSE+(AI)+%40+Daffodil+International+University;Research+Assistant+%40+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Mubas+Sera+Noon+%F0%9F%91%8B;CSE+(AI)+%40+Daffodil+International+University;Research+Assistant+%40+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="Typing intro" />
 
 <p>
   <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-noon131.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
