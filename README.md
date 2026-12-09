@@ -38,7 +38,7 @@ I like building practical technology for everyday problems, from smart health de
 | 🥇 **Bangladesh ICT & Innovation Awards 2025** | Merit Award |
 | 🎖️ **IEB Poster Presentation** | Champion |
 | 💡 **Patent Idea Competition 2025** | Research project showcase |
-| 🧩 **Unlock The Algorithm** | Programming contest finalist |
+| 🧩 **Unlock The Algorithm** | Programming contest participant |
 | ☁️ **AWS Academy Graduate** | Cloud Foundations |
 
 </details>
