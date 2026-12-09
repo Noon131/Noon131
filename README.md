@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Mubas Sera Noon 👋</h1>
 
-<h3>CSE student at Daffodil International University, majoring in AI<br/>Research Assistant at DazDream Technologies</h3>
+<a href="https://noon131.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&height=40&lines=CSE+student+at+Daffodil+International+University;Majoring+in+Artificial+Intelligence;Research+Assistant+at+DazDream+Technologies;Building+smart+health+%26+AI+systems" alt="About me in one line" /></a>
 
 <p>
   <a href="https://noon131.github.io"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
@@ -28,6 +28,10 @@
 
 ### 🏆 Achievements
 
+<details open>
+<summary><b>Click to show or hide</b></summary>
+<br/>
+
 | | |
 |---|---|
 | 🏆 **AI4BD Tech Carnival 2025** | Champion |
@@ -36,6 +40,22 @@
 | 💡 **Patent Idea Competition 2025** | Research project showcase |
 | 🧩 **Unlock The Algorithm** | Programming contest finalist |
 | ☁️ **AWS Academy Graduate** | Cloud Foundations |
+
+</details>
+
+### 🔬 Research
+
+<details>
+<summary><b>💉 Insulin dose prediction for diabetic patients</b> (ongoing)</summary>
+<br/>
+Predicting basal insulin doses for Type 2 diabetic patients, integrated with a medication management system. Builds on <a href="https://github.com/Noon131/Smart-Medicine-Dispenser">AMMAU</a>, my smart medicine dispenser.
+</details>
+
+<details>
+<summary><b>🧸 Interactive learning tool for early childhood education</b> (ongoing)</summary>
+<br/>
+Design and development of an interactive digital learning tool that supports early childhood education.
+</details>
 
 ### 💻 Tech stack
 
@@ -53,6 +73,21 @@
 
 ### 🚀 Featured projects
 
+<div align="center">
+  <a href="https://github.com/Noon131/Smart-Medicine-Dispenser"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Smart-Medicine-Dispenser&theme=tokyonight&hide_border=true" alt="Smart-Medicine-Dispenser" /></a>
+  <a href="https://github.com/Noon131/NoteVerse"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=NoteVerse&theme=tokyonight&hide_border=true" alt="NoteVerse" /></a>
+  <a href="https://github.com/Noon131/diu-shopbot-compiler"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=diu-shopbot-compiler&theme=tokyonight&hide_border=true" alt="diu-shopbot-compiler" /></a>
+  <a href="https://github.com/Noon131/diu-super-shop-management"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=diu-super-shop-management&theme=tokyonight&hide_border=true" alt="diu-super-shop-management" /></a>
+  <a href="https://github.com/Noon131/Distributed-Task-Scheduler"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Distributed-Task-Scheduler&theme=tokyonight&hide_border=true" alt="Distributed-Task-Scheduler" /></a>
+  <a href="https://github.com/Noon131/A-Rainy-Day-at-DIU"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=A-Rainy-Day-at-DIU&theme=tokyonight&hide_border=true" alt="A-Rainy-Day-at-DIU" /></a>
+  <a href="https://github.com/Noon131/Hotel-Management-Network"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Hotel-Management-Network&theme=tokyonight&hide_border=true" alt="Hotel-Management-Network" /></a>
+  <a href="https://github.com/Noon131/Noon131.github.io"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Noon131&repo=Noon131.github.io&theme=tokyonight&hide_border=true" alt="Noon131.github.io" /></a>
+</div>
+
+<details>
+<summary><b>📋 See all projects as a list</b></summary>
+<br/>
+
 | Project | What it is | Stack |
 |---|---|---|
 | 🤖 [**AMMAU · Smart Medicine Dispenser**](https://github.com/Noon131/Smart-Medicine-Dispenser) | Raspberry Pi dispenser with Bangla/English voice alerts and insulin dose support (final-year, QRARG) | Raspberry Pi · Flask · JS |
@@ -62,6 +97,8 @@
 | 🏨 [**Hotel Management Network**](https://github.com/Noon131/Hotel-Management-Network) | Multi-floor hotel network with VLANs and subnetting | Cisco Packet Tracer |
 | 🤖 [**ShopBot Script Compiler**](https://github.com/Noon131/diu-shopbot-compiler) | Chatbot scripting language compiler for DIU Super Shop | C · Flex · Bison |
 | 🛒 [**DIU Super Shop Management**](https://github.com/Noon131/diu-super-shop-management) | Inventory, billing and sales reporting system | MySQL · HTML · CSS · JS |
+
+</details>
 
 ### 📊 GitHub stats
 
