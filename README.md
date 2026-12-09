@@ -57,6 +57,8 @@
 | ⚙️ [**Distributed Task Scheduler**](https://github.com/Noon131/Distributed-Task-Scheduler) | Resource-aware preemptive priority scheduler simulation | Python |
 | 🌧️ [**A Rainy Day at DIU**](https://github.com/Noon131/A-Rainy-Day-at-DIU) | Animated campus scene built only from OpenGL primitives | C++ · OpenGL |
 | 🏨 [**Hotel Management Network**](https://github.com/Noon131/Hotel-Management-Network) | Multi-floor hotel network with VLANs and subnetting | Cisco Packet Tracer |
+| 🤖 [**ShopBot Script Compiler**](https://github.com/Noon131/diu-shopbot-compiler) | Chatbot scripting language compiler for DIU Super Shop | C · Flex · Bison |
+| 🛒 [**DIU Super Shop Management**](https://github.com/Noon131/diu-super-shop-management) | Inventory, billing and sales reporting system | MySQL · HTML · CSS · JS |
 
 ### 📊 GitHub stats
 
